@@ -1,6 +1,6 @@
-code=3
-name=2.0
-path=v3/basic-
+code=4
+name=2.1
+path=v4/basic-
 parts=3
-sha256=0ddd5d5de6daa0625b69333afaf987d4c2f60933d0112b635058599a44c241c9
-notes=New look, six clocks, notification controls and updates inside the app.
+sha256=97d543fb495e7c8952976a7b3313d417bccdbfaf772e7fcb6aadcfa7d8481fcd
+notes=Music screen with controls, six new clocks, a second hand and gliding digits.
